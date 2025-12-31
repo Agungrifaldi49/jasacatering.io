@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pemesanan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <style>
+      body {
+        background-color: #f8f9fa;
+      }
+      .sidebar {
+        background-color: #f39c12;
+        min-height: 100vh;
+      }
+      .sidebar .nav-link {
+        background-color: #f6b04d;
+        color: #000;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        text-align: center;
+        font-weight: 500;
+      }
+      .sidebar .nav-link.active {
+        background-color: #ffd28a;
+        font-weight: bold;
+      }
+      .header {
+        background-color: #e5e5e5;
+        padding: 12px 20px;
+        border-radius: 6px;
+      }
+      .content-box {
+        background-color: #e5e5e5;
+        padding: 20px;
+        border-radius: 6px;
+      }
+      .table thead {
+        background-color: #d9d9d9;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <!-- SIDEBAR -->
+        <div class="col-md-2 sidebar p-3">
+          <img src="../assets/img/logo.png" width="200" class="mt-3 mb-5" alt="" />
+          <nav class="nav flex-column">
+            <a class="nav-link" href="dashboard.html">Dashboard</a>
+            <a class="nav-link" href="jenispaket.html">Jenis Paket</a>
+            <a class="nav-link" href="pemesanan.html">Pemesanan</a>
+            <a class="nav-link" href="../login.html">Logout</a>
+          </nav>
+        </div>
+
+        <!-- MAIN CONTENT -->
+        <div class="col-md-10 p-4">
+          <!-- HEADER -->
+          <div class="header d-flex justify-content-between align-items-center mb-4">
+            <span class="fw-bold">Administrator</span>
+            <i class="bi bi-person-circle fs-4"></i>
+          </div>
+
+          <!-- TITLE -->
+          <h6 class="fw-bold mb-3">Pesanan</h6>
+
+          <!-- TABLE BOX -->
+          <div class="content-box">
+            <div class="table-responsive">
+              <table class="table table-bordered table-sm text-center align-middle">
+                <thead>
+                  <tr>
+                    <th>No</th>
+                    <th>Nama Lengkap</th>
+                    <th>No. Whatsapp</th>
+                    <th>Alamat Lengkap</th>
+                    <th>Tanggal Pengiriman</th>
+                    <th>Jenis Paket</th>
+                    <th>Jumlah Porsi</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>1</td>
+                    <td>Ahmad Mustofa</td>
+                    <td>081234567890</td>
+                    <td>Jl. Mawar No. 12</td>
+                    <td>2025-01-10</td>
+                    <td>Paket 1</td>
+                    <td>10</td>
+                    <td>250.000</td>
+                    <td>
+                      <span class="badge bg-success">Selesai</span>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
